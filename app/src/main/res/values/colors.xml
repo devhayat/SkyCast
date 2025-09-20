@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="primary_dark">#121212</color>
+    <color name="secondary_dark">#1D1D2C</color>
+    <color name="accent_yellow">#FFD54F</color>
+    <color name="accent_blue">#00C6FF</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B0FFFFFF</color>
+    <color name="glass_bg">#33FFFFFF</color>
+    <color name="glass_border">#66FFFFFF</color>
+</resources>

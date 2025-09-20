@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- Light white with slight opacity for glass feel -->
+    <solid android:color="#F2FFFFFF" /> <!-- 95% white -->
+
+    <corners android:radius="12dp" />
+
+    <!-- Light white border for visibility -->
+    <stroke
+        android:width="1dp"
+        android:color="#FFFFFFFF" /> <!-- Pure white stroke -->
+</shape>
